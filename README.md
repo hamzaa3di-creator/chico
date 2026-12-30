@@ -1,4 +1,6 @@
-# Chico
+<p align="center"><img src="assets/logo.png" alt="Chico logo" width="140"></p>
+
+<h1 align="center">Chico</h1>
 
 Chico is your AI voice and keyboard assistant. Say “Hey Chico”, or type. Chico helps with tasks, notes, timers, and the small things that fill a day.
 
