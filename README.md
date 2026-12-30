@@ -4,29 +4,44 @@
 
 <p align="center">Created by <b>Abdikadir Abdi</b></p>
 
-Chico is your AI voice and keyboard assistant. Say “Hey Chico”, or type. Chico helps with tasks, notes, timers, and the small things that fill a day.
+Chico is your voice for everything on your phone: tasks, notes, timers, and translations, all hands-free.
 
 Try it free at [https://app.heychico.co](https://app.heychico.co). The public site is [https://heychico.co](https://heychico.co).
 
+![Chico on a phone](screenshots/landing-phone.png)
+
 ![Chico on the web](screenshots/landing-desktop.png)
 
-## A calm place for the day
+## Talk to Chico
 
-Talk or type. Chico keeps the useful parts close.
+The site has a short demo. Tap the orb, or type a question. Demo chats are not saved.
 
-- **Tasks, notes, timers, and routines.** Capture what matters, start a focus timer, and keep notes in one place.
-- **Eight natural Grok voices.** Choose a voice and keep replies in the voice you picked.
-- **Live translation.** Translate across many languages, including Arabic, while you speak or type.
-- **Deep Search with citations.** Ask a question and read the answer with the sources it used.
-- **Photo and PDF understanding.** Attach a photo or PDF and ask what it says or what to do next.
-- **Hey Chico.** Say the wake word when the microphone is allowed, or keep typing if you prefer.
-- **Personal memory.** Chico can remember the details you choose to save.
-- **Briefings.** Ask for a morning briefing, what is next, or an evening wrap-up.
-- **Screen modes.** Use Chico on a phone, a monitor, in the car, or on a TV.
+![Talk to Chico on a phone](screenshots/landing-phone-demo.png)
+
+## Understood at the GP, the council and the bank
+
+Lay your phone on the table. Each person speaks their language, such as Somali, Arabic, Urdu or Polish, and Chico translates out loud. Careful mode repeats each sentence back before the other person hears it. Careful mode is coming soon.
+
+For serious medical or legal decisions, ask for a professional interpreter.
+
+![Face to face translation on a phone](screenshots/landing-phone-together.png)
+
+![Face to face translation on the desktop site](screenshots/landing-desktop-benefits.png)
+
+## What Chico is for
+
+- **A voice that does tasks.** Say it or type it. Chico can add a task, start a timer, save a note, and keep the day in one place.
+- **Live translation.** Speak or type across languages, including Somali and Arabic. Careful mode is coming soon.
+- **Memory that remembers you.** Save the details you choose. Lasting memory across devices is coming soon.
+- **Privacy first.** You choose what is kept. Export or delete your data, and try Chico without an account.
+- **Phone, desktop, and web.** Open Chico in the browser. App Store and Google Play are coming soon.
+- **Calls and eSIM on Max.** Chico Calls and Chico eSIM are Max extras. They are coming soon.
 
 ![Chico welcome screen](screenshots/app-phone.png)
 
 ![Chico settings](screenshots/app-settings.png)
+
+![Chico desktop](screenshots/app-desktop.png)
 
 ## See it move
 
@@ -34,13 +49,18 @@ Talk or type. Chico keeps the useful parts close.
 
 ## Pricing
 
-Start free. Paid plans are coming soon.
+Start free. Pro includes a 7-day trial. Founder offer: 30% off your first year with code FOUNDER30.
 
 | Plan | Price | What you get |
 | --- | --- | --- |
-| Free | £0 | Everyday tasks, timers, notes, keyboard mode, and built-in voices. |
-| Pro | £9.99/mo or £79/yr | 7-day trial on the annual plan. Custom voices, translation, memory, routines, and screen modes. |
-| Max | £19.99/mo or £159/yr | More outbound calling, priority voices, and multiple custom voice profiles. |
+| Free | £0 | Tasks, timers, notes, typing or talking, and trying Chico without an account. |
+| Pro | £9.99/mo or £79/yr | 7-day free trial. Translation, routines, and screen modes. |
+| Max | £19.99/mo or £159/yr | Priority voice. Chico Calls and Chico eSIM are coming soon. |
+| Family | £24.99/mo or £199/yr | Up to 5 people. Invites are coming soon. |
+
+![Pricing on a phone](screenshots/landing-phone-pricing.png)
+
+![Pricing on the desktop site](screenshots/landing-desktop-pricing.png)
 
 ## Where to use Chico
 
@@ -51,6 +71,8 @@ Start free. Paid plans are coming soon.
 - App Store and Google Play: coming soon
 
 You can try Chico without an account. Email [hello@heychico.co](mailto:hello@heychico.co) if you want a person.
+
+Built in the UK by Abdikadir Abdi.
 
 ## Topics
 
