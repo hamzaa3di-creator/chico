@@ -2,6 +2,8 @@
 
 <h1 align="center">Chico</h1>
 
+<p align="center">Created by <b>Abdikadir Abdi</b></p>
+
 Chico is your AI voice and keyboard assistant. Say “Hey Chico”, or type. Chico helps with tasks, notes, timers, and the small things that fill a day.
 
 Try it free at [https://app.heychico.co](https://app.heychico.co). The public site is [https://heychico.co](https://heychico.co).
@@ -53,3 +55,7 @@ You can try Chico without an account. Email [hello@heychico.co](mailto:hello@hey
 ## Topics
 
 `chico` `voice-assistant` `productivity` `tasks` `timers` `notes` `translation` `ai-assistant`
+
+## Creator
+
+Chico is designed and built by **Abdikadir Abdi**.
